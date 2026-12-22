@@ -9,5 +9,5 @@ B.Tech CSE (AI & ML) student at JNGEC Sundernagar (2026–2030), building strong
 
 ### Projects & Links
 - **Portfolio:** [aadityavermaaa.vercel.app](https://aadityavermaaa.vercel.app)
-- **LinkedIn:** [linkedin.com/in/aaditya-verma-5b9126295](https://www.linkedin.com/in/aaditya-verma-5b9126295)
+- **LinkedIn:** [www.linkedin.com/in/aadityaverma08](www.linkedin.com/in/aadityaverma08)
 - **Email:** aadityaverma2408@gmail.com
