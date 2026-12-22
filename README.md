@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Aaditya Verma
 
-<!--
-**aaditya-verma-dev/aaditya-verma-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE (AI & ML) student at JNGEC Sundernagar (2026–2030), building strong foundations in Python, Data Structures, and Web Development.
 
-Here are some ideas to get you started:
+### Currently Working On
+- Learning **Python** fundamentals and logic building (`python-learning` repo)
+- Practicing **Git & GitHub** workflows directly from VS Code
+- Building web projects with **HTML, CSS, and JavaScript**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects & Links
+- **Portfolio:** [aadityavermaaa.vercel.app](https://aadityavermaaa.vercel.app)
+- **LinkedIn:** [linkedin.com/in/aaditya-verma-5b9126295](https://www.linkedin.com/in/aaditya-verma-5b9126295)
+- **Email:** aadityaverma2408@gmail.com
